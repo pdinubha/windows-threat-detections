@@ -1,0 +1,14 @@
+id: R003
+title: Successful logon after password spray
+type: sequence
+severity: critical
+attack: [T1110.003, T1078]
+description: A source that just generated many failed logons then logs on successfully. Likely a compromised account.
+select:
+  EventID: 4625
+group_by: IpAddress
+distinct: TargetUserName
+count: 5
+window_minutes: 15
+then:
+  EventID: 4624

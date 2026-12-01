@@ -1,0 +1,8 @@
+id: R007
+title: Security audit log cleared
+type: match
+severity: critical
+attack: [T1070.001]
+description: The Security event log was cleared (1102). Attackers do this to hide their tracks; legitimate clears are rare and should be ticketed.
+select:
+  EventID: 1102

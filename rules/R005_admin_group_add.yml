@@ -1,0 +1,9 @@
+id: R005
+title: Account added to a privileged group
+type: match
+severity: high
+attack: [T1098]
+description: A member was added to a local or domain admin group (4732 local, 4728 global, 4756 universal).
+select:
+  EventID: [4732, 4728, 4756]
+  TargetUserName: [Administrators, Domain Admins, Enterprise Admins]

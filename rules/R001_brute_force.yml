@@ -1,0 +1,11 @@
+id: R001
+title: Brute force against a single account
+type: threshold
+severity: medium
+attack: [T1110.001]
+description: Many failed logons (4625) for the same account in a short window, typical of password guessing.
+select:
+  EventID: 4625
+group_by: TargetUserName
+count: 10
+window_minutes: 5

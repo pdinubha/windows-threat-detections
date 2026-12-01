@@ -1,0 +1,10 @@
+id: R004
+title: Encoded or obfuscated PowerShell execution
+type: match
+severity: high
+attack: [T1059.001, T1027]
+description: PowerShell launched with a base64-encoded command or in-memory download cradle. The engine decodes the payload into the alert.
+select:
+  EventID: 4688
+  NewProcessName|endswith: \powershell.exe
+  CommandLine|contains: [" -enc ", " -encodedcommand ", " -e ", "frombase64string", "downloadstring", "iex("]

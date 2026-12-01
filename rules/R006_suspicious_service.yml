@@ -1,0 +1,9 @@
+id: R006
+title: Suspicious service installed (possible PsExec-style lateral movement)
+type: match
+severity: high
+attack: [T1543.003, T1569.002, T1021.002]
+description: A new service (7045) whose binary path points at a remote-execution tool, an admin share, or a shell.
+select:
+  EventID: 7045
+  ImagePath|contains: [psexesvc, "\\admin$", "cmd.exe /c", "powershell", "\\temp\\"]

@@ -1,0 +1,457 @@
+{"TimeCreated": "2026-11-20T03:00:00Z", "EventID": 7045, "Computer": "FS-01", "ServiceName": "WinDefendUpdate", "ImagePath": "C:\\Program Files\\Windows Defender\\MsMpEng.exe", "AccountName": "LocalSystem"}
+{"TimeCreated": "2026-11-20T07:01:01Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "kchen", "LogonType": 10, "IpAddress": "10.0.4.57"}
+{"TimeCreated": "2026-11-20T07:04:44Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "bdavis", "LogonType": 2, "IpAddress": "10.0.2.27"}
+{"TimeCreated": "2026-11-20T07:09:11Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.3.182"}
+{"TimeCreated": "2026-11-20T07:12:22Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "mlee", "LogonType": 10, "IpAddress": "10.0.4.156"}
+{"TimeCreated": "2026-11-20T07:13:45Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "kchen", "LogonType": 10, "IpAddress": "10.0.4.186"}
+{"TimeCreated": "2026-11-20T07:15:37Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "tnguyen", "LogonType": 3, "IpAddress": "10.0.3.27"}
+{"TimeCreated": "2026-11-20T07:17:19Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.1.56"}
+{"TimeCreated": "2026-11-20T07:17:35Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "swilson", "LogonType": 10, "IpAddress": "10.0.5.157"}
+{"TimeCreated": "2026-11-20T07:18:36Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "mlee", "LogonType": 10, "IpAddress": "10.0.3.47"}
+{"TimeCreated": "2026-11-20T07:19:59Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.6.87"}
+{"TimeCreated": "2026-11-20T07:20:50Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "bdavis", "LogonType": 2, "IpAddress": "10.0.1.122"}
+{"TimeCreated": "2026-11-20T07:21:22Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "agarcia", "LogonType": 3, "IpAddress": "10.0.3.105"}
+{"TimeCreated": "2026-11-20T07:24:54Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "kchen", "LogonType": 2, "IpAddress": "10.0.5.106"}
+{"TimeCreated": "2026-11-20T07:26:01Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "swilson", "LogonType": 10, "IpAddress": "10.0.3.197"}
+{"TimeCreated": "2026-11-20T07:28:43Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "dbrown", "LogonType": 3, "IpAddress": "10.0.6.14"}
+{"TimeCreated": "2026-11-20T07:29:05Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "kchen", "LogonType": 10, "IpAddress": "10.0.3.51"}
+{"TimeCreated": "2026-11-20T07:30:02Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "jsmith", "LogonType": 3, "IpAddress": "10.0.6.42"}
+{"TimeCreated": "2026-11-20T07:33:21Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "swilson", "LogonType": 10, "IpAddress": "10.0.6.130"}
+{"TimeCreated": "2026-11-20T07:34:26Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "swilson", "LogonType": 10, "IpAddress": "10.0.1.192"}
+{"TimeCreated": "2026-11-20T07:35:46Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "lmartin", "LogonType": 10, "IpAddress": "10.0.4.170"}
+{"TimeCreated": "2026-11-20T07:37:32Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "rpatel", "LogonType": 10, "IpAddress": "10.0.1.167"}
+{"TimeCreated": "2026-11-20T07:40:00Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "bdavis", "LogonType": 2, "IpAddress": "10.0.2.59"}
+{"TimeCreated": "2026-11-20T07:43:23Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "dbrown", "LogonType": 10, "IpAddress": "10.0.4.144"}
+{"TimeCreated": "2026-11-20T07:45:30Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "hkim", "LogonType": 2, "IpAddress": "10.0.4.135"}
+{"TimeCreated": "2026-11-20T07:45:54Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.1.69"}
+{"TimeCreated": "2026-11-20T07:47:07Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "agarcia", "LogonType": 10, "IpAddress": "10.0.6.155"}
+{"TimeCreated": "2026-11-20T07:48:53Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "hkim", "LogonType": 2, "IpAddress": "10.0.2.48"}
+{"TimeCreated": "2026-11-20T07:50:55Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "mlee", "LogonType": 10, "IpAddress": "10.0.6.144"}
+{"TimeCreated": "2026-11-20T07:52:05Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.3.92"}
+{"TimeCreated": "2026-11-20T07:53:05Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "jsmith", "LogonType": 10, "IpAddress": "10.0.3.164"}
+{"TimeCreated": "2026-11-20T08:03:49Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "kchen", "LogonType": 3, "IpAddress": "10.0.1.196"}
+{"TimeCreated": "2026-11-20T08:03:58Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "dbrown", "LogonType": 3, "IpAddress": "10.0.4.129"}
+{"TimeCreated": "2026-11-20T08:07:42Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "kchen", "LogonType": 3, "IpAddress": "10.0.3.124"}
+{"TimeCreated": "2026-11-20T08:09:39Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "kchen", "LogonType": 3, "IpAddress": "10.0.6.49"}
+{"TimeCreated": "2026-11-20T08:11:30Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "tnguyen", "LogonType": 2, "IpAddress": "10.0.5.153"}
+{"TimeCreated": "2026-11-20T08:12:33Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "jsmith", "LogonType": 2, "IpAddress": "10.0.3.70"}
+{"TimeCreated": "2026-11-20T08:13:50Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "bdavis", "LogonType": 10, "IpAddress": "10.0.1.104"}
+{"TimeCreated": "2026-11-20T08:15:15Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.3.196"}
+{"TimeCreated": "2026-11-20T08:15:35Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "agarcia", "LogonType": 2, "IpAddress": "10.0.5.16"}
+{"TimeCreated": "2026-11-20T08:15:45Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "tnguyen", "LogonType": 2, "IpAddress": "10.0.3.46"}
+{"TimeCreated": "2026-11-20T08:15:49Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "rpatel", "LogonType": 2, "IpAddress": "10.0.4.153"}
+{"TimeCreated": "2026-11-20T08:19:11Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.2.43"}
+{"TimeCreated": "2026-11-20T08:22:09Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "kchen", "LogonType": 3, "IpAddress": "10.0.6.122"}
+{"TimeCreated": "2026-11-20T08:24:42Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "lmartin", "LogonType": 10, "IpAddress": "10.0.2.43"}
+{"TimeCreated": "2026-11-20T08:26:43Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "rpatel", "LogonType": 10, "IpAddress": "10.0.4.54"}
+{"TimeCreated": "2026-11-20T08:27:25Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "kchen", "LogonType": 2, "IpAddress": "10.0.3.82"}
+{"TimeCreated": "2026-11-20T08:30:36Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "ojones", "LogonType": 3, "IpAddress": "10.0.6.160", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T08:30:48Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "rpatel", "LogonType": 10, "IpAddress": "10.0.2.190"}
+{"TimeCreated": "2026-11-20T08:32:05Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "mlee", "LogonType": 10, "IpAddress": "10.0.5.32"}
+{"TimeCreated": "2026-11-20T08:32:09Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "bdavis", "LogonType": 10, "IpAddress": "10.0.3.159"}
+{"TimeCreated": "2026-11-20T08:32:15Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "jsmith", "LogonType": 3, "IpAddress": "10.0.1.34"}
+{"TimeCreated": "2026-11-20T08:37:23Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "bdavis", "LogonType": 2, "IpAddress": "10.0.4.66"}
+{"TimeCreated": "2026-11-20T08:41:48Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "agarcia", "LogonType": 10, "IpAddress": "10.0.2.194"}
+{"TimeCreated": "2026-11-20T08:42:09Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "rpatel", "LogonType": 2, "IpAddress": "10.0.5.198"}
+{"TimeCreated": "2026-11-20T08:43:53Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.1.79"}
+{"TimeCreated": "2026-11-20T08:44:06Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.5.177"}
+{"TimeCreated": "2026-11-20T08:45:35Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "hkim", "LogonType": 10, "IpAddress": "10.0.1.108"}
+{"TimeCreated": "2026-11-20T08:47:21Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "kchen", "LogonType": 10, "IpAddress": "10.0.3.189"}
+{"TimeCreated": "2026-11-20T08:48:40Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "kchen", "LogonType": 2, "IpAddress": "10.0.3.142"}
+{"TimeCreated": "2026-11-20T08:49:48Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "rpatel", "LogonType": 2, "IpAddress": "10.0.3.24"}
+{"TimeCreated": "2026-11-20T08:51:59Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "mlee", "LogonType": 10, "IpAddress": "10.0.6.172"}
+{"TimeCreated": "2026-11-20T08:53:53Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "tnguyen", "LogonType": 3, "IpAddress": "10.0.4.144"}
+{"TimeCreated": "2026-11-20T08:54:43Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.4.125"}
+{"TimeCreated": "2026-11-20T08:54:54Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "kchen", "LogonType": 2, "IpAddress": "10.0.1.61"}
+{"TimeCreated": "2026-11-20T08:56:05Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "bdavis", "LogonType": 3, "IpAddress": "10.0.1.152"}
+{"TimeCreated": "2026-11-20T08:56:54Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.5.158"}
+{"TimeCreated": "2026-11-20T08:57:51Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "rpatel", "LogonType": 2, "IpAddress": "10.0.5.121"}
+{"TimeCreated": "2026-11-20T08:58:22Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "kchen", "LogonType": 10, "IpAddress": "10.0.6.73"}
+{"TimeCreated": "2026-11-20T08:58:25Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "jsmith", "LogonType": 10, "IpAddress": "10.0.2.80"}
+{"TimeCreated": "2026-11-20T08:59:56Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "rpatel", "LogonType": 3, "IpAddress": "10.0.2.126"}
+{"TimeCreated": "2026-11-20T09:00:35Z", "EventID": 4688, "Computer": "WS-12", "SubjectUserName": "ojones", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe Get-Process | Sort-Object CPU"}
+{"TimeCreated": "2026-11-20T09:03:50Z", "EventID": 4688, "Computer": "WS-17", "SubjectUserName": "agarcia", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe -NoProfile Get-Service"}
+{"TimeCreated": "2026-11-20T09:05:16Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.6.64"}
+{"TimeCreated": "2026-11-20T09:05:32Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.2.81"}
+{"TimeCreated": "2026-11-20T09:06:07Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "kchen", "LogonType": 10, "IpAddress": "10.0.3.79"}
+{"TimeCreated": "2026-11-20T09:08:19Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "bdavis", "LogonType": 3, "IpAddress": "10.0.4.72"}
+{"TimeCreated": "2026-11-20T09:10:53Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.2.36"}
+{"TimeCreated": "2026-11-20T09:11:16Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "kchen", "LogonType": 10, "IpAddress": "10.0.5.10"}
+{"TimeCreated": "2026-11-20T09:11:28Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "dbrown", "LogonType": 2, "IpAddress": "10.0.2.107"}
+{"TimeCreated": "2026-11-20T09:12:31Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "lmartin", "LogonType": 10, "IpAddress": "10.0.5.79"}
+{"TimeCreated": "2026-11-20T09:14:34Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.5.130", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T09:14:39Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "ojones", "LogonType": 3, "IpAddress": "10.0.6.91"}
+{"TimeCreated": "2026-11-20T09:14:55Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "tnguyen", "LogonType": 3, "IpAddress": "10.0.3.93"}
+{"TimeCreated": "2026-11-20T09:16:48Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "bdavis", "LogonType": 3, "IpAddress": "10.0.4.91", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T09:18:43Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.3.129"}
+{"TimeCreated": "2026-11-20T09:20:55Z", "EventID": 4688, "Computer": "WS-17", "SubjectUserName": "lmartin", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe -NoProfile Get-Service"}
+{"TimeCreated": "2026-11-20T09:22:19Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "agarcia", "LogonType": 10, "IpAddress": "10.0.5.145"}
+{"TimeCreated": "2026-11-20T09:22:48Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "swilson", "LogonType": 10, "IpAddress": "10.0.5.144"}
+{"TimeCreated": "2026-11-20T09:24:49Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "dbrown", "LogonType": 2, "IpAddress": "10.0.4.96"}
+{"TimeCreated": "2026-11-20T09:26:48Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.2.67"}
+{"TimeCreated": "2026-11-20T09:27:44Z", "EventID": 4688, "Computer": "WS-21", "SubjectUserName": "hkim", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe -NoProfile Get-Service"}
+{"TimeCreated": "2026-11-20T09:28:56Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "tnguyen", "LogonType": 3, "IpAddress": "10.0.1.35", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T09:30:10Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "jsmith", "LogonType": 3, "IpAddress": "10.0.2.144"}
+{"TimeCreated": "2026-11-20T09:34:56Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "hkim", "LogonType": 2, "IpAddress": "10.0.6.33"}
+{"TimeCreated": "2026-11-20T09:34:58Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.4.104"}
+{"TimeCreated": "2026-11-20T09:35:45Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.4.155"}
+{"TimeCreated": "2026-11-20T09:37:22Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.1.38"}
+{"TimeCreated": "2026-11-20T09:37:31Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "dbrown", "LogonType": 10, "IpAddress": "10.0.6.86"}
+{"TimeCreated": "2026-11-20T09:37:55Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "jsmith", "LogonType": 3, "IpAddress": "10.0.6.145", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T09:38:02Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "tnguyen", "LogonType": 2, "IpAddress": "10.0.1.197"}
+{"TimeCreated": "2026-11-20T09:39:17Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "dbrown", "LogonType": 10, "IpAddress": "10.0.2.186"}
+{"TimeCreated": "2026-11-20T09:39:46Z", "EventID": 4688, "Computer": "WS-12", "SubjectUserName": "swilson", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe -NoProfile Get-Service"}
+{"TimeCreated": "2026-11-20T09:40:51Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.2.163"}
+{"TimeCreated": "2026-11-20T09:40:56Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "swilson", "LogonType": 10, "IpAddress": "10.0.6.107"}
+{"TimeCreated": "2026-11-20T09:44:28Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.4.180"}
+{"TimeCreated": "2026-11-20T09:45:14Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "mlee", "LogonType": 10, "IpAddress": "10.0.5.160"}
+{"TimeCreated": "2026-11-20T09:45:44Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "jsmith", "LogonType": 10, "IpAddress": "10.0.4.80"}
+{"TimeCreated": "2026-11-20T09:47:42Z", "EventID": 4688, "Computer": "WS-17", "SubjectUserName": "kchen", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe -NoProfile Get-Service"}
+{"TimeCreated": "2026-11-20T09:48:56Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "agarcia", "LogonType": 2, "IpAddress": "10.0.6.29"}
+{"TimeCreated": "2026-11-20T09:52:46Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "rpatel", "LogonType": 3, "IpAddress": "10.0.2.166"}
+{"TimeCreated": "2026-11-20T09:54:40Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "tnguyen", "LogonType": 3, "IpAddress": "10.0.5.173"}
+{"TimeCreated": "2026-11-20T09:56:05Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "bdavis", "LogonType": 3, "IpAddress": "10.0.1.130"}
+{"TimeCreated": "2026-11-20T09:56:42Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "tnguyen", "LogonType": 10, "IpAddress": "10.0.3.64"}
+{"TimeCreated": "2026-11-20T09:58:48Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "rpatel", "LogonType": 2, "IpAddress": "10.0.6.59"}
+{"TimeCreated": "2026-11-20T09:58:56Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.6.79", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T09:59:15Z", "EventID": 4688, "Computer": "WS-12", "SubjectUserName": "swilson", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe Get-ChildItem C:\\Users"}
+{"TimeCreated": "2026-11-20T10:00:00Z", "EventID": 4732, "Computer": "WS-21", "TargetUserName": "Remote Desktop Users", "MemberName": "CN=mlee", "SubjectUserName": "it-admin"}
+{"TimeCreated": "2026-11-20T10:00:17Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.4.38"}
+{"TimeCreated": "2026-11-20T10:00:21Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "rpatel", "LogonType": 3, "IpAddress": "10.0.1.56"}
+{"TimeCreated": "2026-11-20T10:01:08Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "hkim", "LogonType": 10, "IpAddress": "10.0.5.33"}
+{"TimeCreated": "2026-11-20T10:01:30Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "hkim", "LogonType": 10, "IpAddress": "10.0.6.93"}
+{"TimeCreated": "2026-11-20T10:03:00Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "agarcia", "LogonType": 10, "IpAddress": "10.0.3.54"}
+{"TimeCreated": "2026-11-20T10:03:01Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "lmartin", "LogonType": 10, "IpAddress": "10.0.2.80"}
+{"TimeCreated": "2026-11-20T10:03:23Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "tnguyen", "LogonType": 2, "IpAddress": "10.0.1.107"}
+{"TimeCreated": "2026-11-20T10:05:23Z", "EventID": 4688, "Computer": "WS-11", "SubjectUserName": "agarcia", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe -NoProfile Get-Service"}
+{"TimeCreated": "2026-11-20T10:06:56Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.5.180"}
+{"TimeCreated": "2026-11-20T10:07:10Z", "EventID": 4688, "Computer": "WS-17", "SubjectUserName": "kchen", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe -NoProfile Get-Service"}
+{"TimeCreated": "2026-11-20T10:08:28Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "swilson", "LogonType": 2, "IpAddress": "10.0.2.28"}
+{"TimeCreated": "2026-11-20T10:08:35Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "jsmith", "LogonType": 3, "IpAddress": "10.0.2.77"}
+{"TimeCreated": "2026-11-20T10:09:56Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "ojones", "LogonType": 3, "IpAddress": "10.0.6.149", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T10:11:41Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "rpatel", "LogonType": 3, "IpAddress": "10.0.6.30", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T10:12:37Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "bdavis", "LogonType": 3, "IpAddress": "10.0.4.130"}
+{"TimeCreated": "2026-11-20T10:13:37Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "kchen", "LogonType": 2, "IpAddress": "10.0.2.145"}
+{"TimeCreated": "2026-11-20T10:14:11Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "dbrown", "LogonType": 2, "IpAddress": "10.0.3.179"}
+{"TimeCreated": "2026-11-20T10:17:00Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "rpatel", "LogonType": 3, "IpAddress": "10.0.3.190", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T10:17:02Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.4.48"}
+{"TimeCreated": "2026-11-20T10:17:51Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "jsmith", "LogonType": 3, "IpAddress": "10.0.6.38"}
+{"TimeCreated": "2026-11-20T10:19:04Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "hkim", "LogonType": 2, "IpAddress": "10.0.4.112"}
+{"TimeCreated": "2026-11-20T10:23:33Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "tnguyen", "LogonType": 10, "IpAddress": "10.0.1.11"}
+{"TimeCreated": "2026-11-20T10:26:12Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "mlee", "LogonType": 10, "IpAddress": "10.0.2.49"}
+{"TimeCreated": "2026-11-20T10:27:02Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "agarcia", "LogonType": 3, "IpAddress": "10.0.4.186", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T10:28:15Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "bdavis", "LogonType": 10, "IpAddress": "10.0.2.59"}
+{"TimeCreated": "2026-11-20T10:28:48Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "rpatel", "LogonType": 10, "IpAddress": "10.0.6.90"}
+{"TimeCreated": "2026-11-20T10:31:00Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "lmartin", "LogonType": 2, "IpAddress": "10.0.2.69"}
+{"TimeCreated": "2026-11-20T10:34:01Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "jsmith", "LogonType": 2, "IpAddress": "10.0.3.112"}
+{"TimeCreated": "2026-11-20T10:34:31Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.4.144", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T10:35:43Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "dbrown", "LogonType": 3, "IpAddress": "10.0.3.30"}
+{"TimeCreated": "2026-11-20T10:36:29Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.1.172"}
+{"TimeCreated": "2026-11-20T10:39:48Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.2.165"}
+{"TimeCreated": "2026-11-20T10:39:59Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "hkim", "LogonType": 2, "IpAddress": "10.0.3.115"}
+{"TimeCreated": "2026-11-20T10:40:01Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "ojones", "LogonType": 2, "IpAddress": "10.0.3.89"}
+{"TimeCreated": "2026-11-20T10:42:01Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "swilson", "LogonType": 2, "IpAddress": "10.0.4.64"}
+{"TimeCreated": "2026-11-20T10:43:08Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "ojones", "LogonType": 2, "IpAddress": "10.0.5.66"}
+{"TimeCreated": "2026-11-20T10:44:04Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "kchen", "LogonType": 2, "IpAddress": "10.0.5.172"}
+{"TimeCreated": "2026-11-20T10:44:30Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "rpatel", "LogonType": 2, "IpAddress": "10.0.4.10"}
+{"TimeCreated": "2026-11-20T10:45:56Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "kchen", "LogonType": 3, "IpAddress": "10.0.6.194", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T10:46:18Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.5.135"}
+{"TimeCreated": "2026-11-20T10:48:09Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "kchen", "LogonType": 10, "IpAddress": "10.0.5.39"}
+{"TimeCreated": "2026-11-20T10:48:35Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.6.75", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T10:52:16Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "mlee", "LogonType": 3, "IpAddress": "10.0.4.19"}
+{"TimeCreated": "2026-11-20T10:52:31Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "kchen", "LogonType": 2, "IpAddress": "10.0.6.128"}
+{"TimeCreated": "2026-11-20T10:54:11Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "rpatel", "LogonType": 3, "IpAddress": "10.0.5.189"}
+{"TimeCreated": "2026-11-20T10:55:40Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.6.178"}
+{"TimeCreated": "2026-11-20T10:57:04Z", "EventID": 4688, "Computer": "WS-21", "SubjectUserName": "hkim", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe Get-ChildItem C:\\Users"}
+{"TimeCreated": "2026-11-20T10:58:48Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "kchen", "LogonType": 2, "IpAddress": "10.0.2.97"}
+{"TimeCreated": "2026-11-20T10:59:47Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "bdavis", "LogonType": 2, "IpAddress": "10.0.1.46"}
+{"TimeCreated": "2026-11-20T11:00:40Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "jsmith", "LogonType": 2, "IpAddress": "10.0.6.73"}
+{"TimeCreated": "2026-11-20T11:05:56Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "agarcia", "LogonType": 2, "IpAddress": "10.0.5.153"}
+{"TimeCreated": "2026-11-20T11:07:02Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "agarcia", "LogonType": 3, "IpAddress": "10.0.1.33"}
+{"TimeCreated": "2026-11-20T11:08:17Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "swilson", "LogonType": 2, "IpAddress": "10.0.3.89"}
+{"TimeCreated": "2026-11-20T11:08:42Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "agarcia", "LogonType": 3, "IpAddress": "10.0.4.146", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T11:08:57Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "kchen", "LogonType": 10, "IpAddress": "10.0.2.156"}
+{"TimeCreated": "2026-11-20T11:10:07Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "dbrown", "LogonType": 3, "IpAddress": "10.0.3.118"}
+{"TimeCreated": "2026-11-20T11:10:35Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "dbrown", "LogonType": 3, "IpAddress": "10.0.3.47", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T11:10:56Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "bdavis", "LogonType": 10, "IpAddress": "10.0.5.181"}
+{"TimeCreated": "2026-11-20T11:11:02Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "swilson", "LogonType": 10, "IpAddress": "10.0.4.88"}
+{"TimeCreated": "2026-11-20T11:11:03Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "jsmith", "LogonType": 3, "IpAddress": "10.0.4.117"}
+{"TimeCreated": "2026-11-20T11:11:23Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "ojones", "LogonType": 3, "IpAddress": "10.0.4.139"}
+{"TimeCreated": "2026-11-20T11:11:52Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.5.12"}
+{"TimeCreated": "2026-11-20T11:12:45Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "dbrown", "LogonType": 3, "IpAddress": "10.0.6.131"}
+{"TimeCreated": "2026-11-20T11:12:48Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "agarcia", "LogonType": 2, "IpAddress": "10.0.1.116"}
+{"TimeCreated": "2026-11-20T11:14:09Z", "EventID": 4688, "Computer": "WS-12", "SubjectUserName": "jsmith", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe Get-Process | Sort-Object CPU"}
+{"TimeCreated": "2026-11-20T11:14:13Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "ojones", "LogonType": 3, "IpAddress": "10.0.1.191"}
+{"TimeCreated": "2026-11-20T11:14:59Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.5.184"}
+{"TimeCreated": "2026-11-20T11:15:07Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "rpatel", "LogonType": 10, "IpAddress": "10.0.5.48"}
+{"TimeCreated": "2026-11-20T11:19:21Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "ojones", "LogonType": 3, "IpAddress": "10.0.5.96"}
+{"TimeCreated": "2026-11-20T11:22:42Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "hkim", "LogonType": 2, "IpAddress": "10.0.1.16"}
+{"TimeCreated": "2026-11-20T11:24:54Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "jsmith", "LogonType": 2, "IpAddress": "10.0.2.192"}
+{"TimeCreated": "2026-11-20T11:25:35Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "rpatel", "LogonType": 2, "IpAddress": "10.0.2.117"}
+{"TimeCreated": "2026-11-20T11:26:29Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.5.20"}
+{"TimeCreated": "2026-11-20T11:26:55Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.1.113"}
+{"TimeCreated": "2026-11-20T11:28:13Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.1.52"}
+{"TimeCreated": "2026-11-20T11:29:00Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.1.62"}
+{"TimeCreated": "2026-11-20T11:29:47Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "kchen", "LogonType": 10, "IpAddress": "10.0.1.171"}
+{"TimeCreated": "2026-11-20T11:31:07Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "dbrown", "LogonType": 2, "IpAddress": "10.0.2.91"}
+{"TimeCreated": "2026-11-20T11:31:57Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "hkim", "LogonType": 2, "IpAddress": "10.0.2.30"}
+{"TimeCreated": "2026-11-20T11:32:46Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "bdavis", "LogonType": 3, "IpAddress": "10.0.4.35", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T11:39:16Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "tnguyen", "LogonType": 10, "IpAddress": "10.0.6.61"}
+{"TimeCreated": "2026-11-20T11:39:20Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "rpatel", "LogonType": 3, "IpAddress": "10.0.1.22"}
+{"TimeCreated": "2026-11-20T11:41:20Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "mlee", "LogonType": 10, "IpAddress": "10.0.4.28"}
+{"TimeCreated": "2026-11-20T11:42:45Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "ojones", "LogonType": 3, "IpAddress": "10.0.2.45"}
+{"TimeCreated": "2026-11-20T11:45:31Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "jsmith", "LogonType": 10, "IpAddress": "10.0.2.87"}
+{"TimeCreated": "2026-11-20T11:46:25Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "mlee", "LogonType": 10, "IpAddress": "10.0.1.123"}
+{"TimeCreated": "2026-11-20T11:47:25Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "bdavis", "LogonType": 10, "IpAddress": "10.0.3.167"}
+{"TimeCreated": "2026-11-20T11:47:41Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.3.114"}
+{"TimeCreated": "2026-11-20T11:47:47Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "lmartin", "LogonType": 10, "IpAddress": "10.0.6.199"}
+{"TimeCreated": "2026-11-20T11:48:51Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "dbrown", "LogonType": 10, "IpAddress": "10.0.6.70"}
+{"TimeCreated": "2026-11-20T11:50:18Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "bdavis", "LogonType": 2, "IpAddress": "10.0.3.95"}
+{"TimeCreated": "2026-11-20T11:51:34Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "hkim", "LogonType": 10, "IpAddress": "10.0.4.198"}
+{"TimeCreated": "2026-11-20T11:51:44Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "jsmith", "LogonType": 3, "IpAddress": "10.0.5.43"}
+{"TimeCreated": "2026-11-20T11:52:27Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "dbrown", "LogonType": 10, "IpAddress": "10.0.4.116"}
+{"TimeCreated": "2026-11-20T11:52:37Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "tnguyen", "LogonType": 2, "IpAddress": "10.0.6.104"}
+{"TimeCreated": "2026-11-20T11:52:59Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.5.103"}
+{"TimeCreated": "2026-11-20T11:54:43Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.5.149"}
+{"TimeCreated": "2026-11-20T11:55:06Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "bdavis", "LogonType": 10, "IpAddress": "10.0.4.80"}
+{"TimeCreated": "2026-11-20T11:55:51Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "kchen", "LogonType": 10, "IpAddress": "10.0.1.125"}
+{"TimeCreated": "2026-11-20T11:56:16Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.5.92"}
+{"TimeCreated": "2026-11-20T11:56:33Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.1.66"}
+{"TimeCreated": "2026-11-20T11:56:44Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "agarcia", "LogonType": 2, "IpAddress": "10.0.3.108"}
+{"TimeCreated": "2026-11-20T11:58:20Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "bdavis", "LogonType": 2, "IpAddress": "10.0.6.91"}
+{"TimeCreated": "2026-11-20T12:00:11Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "kchen", "LogonType": 3, "IpAddress": "10.0.1.113"}
+{"TimeCreated": "2026-11-20T12:01:46Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "mlee", "LogonType": 3, "IpAddress": "10.0.5.154"}
+{"TimeCreated": "2026-11-20T12:03:13Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.5.85"}
+{"TimeCreated": "2026-11-20T12:03:18Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.3.183"}
+{"TimeCreated": "2026-11-20T12:04:33Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.4.193"}
+{"TimeCreated": "2026-11-20T12:05:20Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "mlee", "LogonType": 10, "IpAddress": "10.0.1.22"}
+{"TimeCreated": "2026-11-20T12:05:41Z", "EventID": 4688, "Computer": "WS-17", "SubjectUserName": "dbrown", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe Get-Process | Sort-Object CPU"}
+{"TimeCreated": "2026-11-20T12:09:29Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.5.24"}
+{"TimeCreated": "2026-11-20T12:09:36Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "ojones", "LogonType": 2, "IpAddress": "10.0.1.75"}
+{"TimeCreated": "2026-11-20T12:09:48Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "swilson", "LogonType": 2, "IpAddress": "10.0.1.74"}
+{"TimeCreated": "2026-11-20T12:10:24Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "bdavis", "LogonType": 2, "IpAddress": "10.0.3.67"}
+{"TimeCreated": "2026-11-20T12:10:31Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.2.159"}
+{"TimeCreated": "2026-11-20T12:12:43Z", "EventID": 4688, "Computer": "WS-12", "SubjectUserName": "mlee", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe -NoProfile Get-Service"}
+{"TimeCreated": "2026-11-20T12:13:41Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.5.165"}
+{"TimeCreated": "2026-11-20T12:14:13Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "bdavis", "LogonType": 3, "IpAddress": "10.0.1.33"}
+{"TimeCreated": "2026-11-20T12:14:40Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "lmartin", "LogonType": 2, "IpAddress": "10.0.5.30"}
+{"TimeCreated": "2026-11-20T12:16:40Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.6.80", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T12:18:44Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.4.28"}
+{"TimeCreated": "2026-11-20T12:19:33Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "tnguyen", "LogonType": 3, "IpAddress": "10.0.3.152", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T12:20:45Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.2.178"}
+{"TimeCreated": "2026-11-20T12:26:55Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "jsmith", "LogonType": 10, "IpAddress": "10.0.5.94"}
+{"TimeCreated": "2026-11-20T12:28:21Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "lmartin", "LogonType": 2, "IpAddress": "10.0.6.118"}
+{"TimeCreated": "2026-11-20T12:29:10Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "rpatel", "LogonType": 2, "IpAddress": "10.0.1.110"}
+{"TimeCreated": "2026-11-20T12:31:19Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "tnguyen", "LogonType": 2, "IpAddress": "10.0.3.67"}
+{"TimeCreated": "2026-11-20T12:31:41Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "agarcia", "LogonType": 10, "IpAddress": "10.0.2.53"}
+{"TimeCreated": "2026-11-20T12:32:32Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.6.143"}
+{"TimeCreated": "2026-11-20T12:33:32Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "jsmith", "LogonType": 2, "IpAddress": "10.0.6.176"}
+{"TimeCreated": "2026-11-20T12:33:35Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "tnguyen", "LogonType": 10, "IpAddress": "10.0.3.22"}
+{"TimeCreated": "2026-11-20T12:34:49Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.6.154"}
+{"TimeCreated": "2026-11-20T12:35:26Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "agarcia", "LogonType": 3, "IpAddress": "10.0.4.97"}
+{"TimeCreated": "2026-11-20T12:36:17Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.2.170"}
+{"TimeCreated": "2026-11-20T12:40:08Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "tnguyen", "LogonType": 2, "IpAddress": "10.0.3.119"}
+{"TimeCreated": "2026-11-20T12:45:00Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "agarcia", "LogonType": 3, "IpAddress": "10.0.3.109"}
+{"TimeCreated": "2026-11-20T12:45:12Z", "EventID": 4688, "Computer": "WS-17", "SubjectUserName": "mlee", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe Get-Process | Sort-Object CPU"}
+{"TimeCreated": "2026-11-20T12:48:07Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "agarcia", "LogonType": 10, "IpAddress": "10.0.2.74"}
+{"TimeCreated": "2026-11-20T12:49:06Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.6.36"}
+{"TimeCreated": "2026-11-20T12:50:32Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.4.166"}
+{"TimeCreated": "2026-11-20T12:52:26Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "rpatel", "LogonType": 2, "IpAddress": "10.0.3.183"}
+{"TimeCreated": "2026-11-20T12:52:31Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "tnguyen", "LogonType": 3, "IpAddress": "10.0.4.79"}
+{"TimeCreated": "2026-11-20T12:55:13Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "bdavis", "LogonType": 10, "IpAddress": "10.0.2.134"}
+{"TimeCreated": "2026-11-20T12:56:35Z", "EventID": 4688, "Computer": "WS-21", "SubjectUserName": "lmartin", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe Get-Process | Sort-Object CPU"}
+{"TimeCreated": "2026-11-20T12:57:50Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "bdavis", "LogonType": 2, "IpAddress": "10.0.1.159"}
+{"TimeCreated": "2026-11-20T12:59:05Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "lmartin", "LogonType": 2, "IpAddress": "10.0.4.130"}
+{"TimeCreated": "2026-11-20T12:59:20Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "hkim", "LogonType": 2, "IpAddress": "10.0.4.80"}
+{"TimeCreated": "2026-11-20T13:00:45Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "mlee", "LogonType": 3, "IpAddress": "10.0.5.86"}
+{"TimeCreated": "2026-11-20T13:03:33Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "lmartin", "LogonType": 2, "IpAddress": "10.0.2.39"}
+{"TimeCreated": "2026-11-20T13:05:07Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "rpatel", "LogonType": 10, "IpAddress": "10.0.2.193"}
+{"TimeCreated": "2026-11-20T13:08:10Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "kchen", "LogonType": 2, "IpAddress": "10.0.5.140"}
+{"TimeCreated": "2026-11-20T13:10:41Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "kchen", "LogonType": 3, "IpAddress": "10.0.1.78"}
+{"TimeCreated": "2026-11-20T13:10:42Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.3.180"}
+{"TimeCreated": "2026-11-20T13:14:31Z", "EventID": 4688, "Computer": "WS-11", "SubjectUserName": "rpatel", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe Get-Process | Sort-Object CPU"}
+{"TimeCreated": "2026-11-20T13:15:17Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "jsmith", "LogonType": 10, "IpAddress": "10.0.1.63"}
+{"TimeCreated": "2026-11-20T13:15:36Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "dbrown", "LogonType": 2, "IpAddress": "10.0.3.83"}
+{"TimeCreated": "2026-11-20T13:16:23Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "tnguyen", "LogonType": 10, "IpAddress": "10.0.3.28"}
+{"TimeCreated": "2026-11-20T13:17:28Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.3.15"}
+{"TimeCreated": "2026-11-20T13:17:42Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "swilson", "LogonType": 2, "IpAddress": "10.0.5.32"}
+{"TimeCreated": "2026-11-20T13:20:17Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "tnguyen", "LogonType": 3, "IpAddress": "10.0.2.34"}
+{"TimeCreated": "2026-11-20T13:23:49Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "swilson", "LogonType": 10, "IpAddress": "10.0.3.118"}
+{"TimeCreated": "2026-11-20T13:24:27Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "agarcia", "LogonType": 2, "IpAddress": "10.0.1.88"}
+{"TimeCreated": "2026-11-20T13:25:30Z", "EventID": 4688, "Computer": "WS-17", "SubjectUserName": "rpatel", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe -NoProfile Get-Service"}
+{"TimeCreated": "2026-11-20T13:27:00Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "tnguyen", "LogonType": 2, "IpAddress": "10.0.5.10"}
+{"TimeCreated": "2026-11-20T13:28:38Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "jsmith", "LogonType": 3, "IpAddress": "10.0.1.42"}
+{"TimeCreated": "2026-11-20T13:28:39Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.3.200"}
+{"TimeCreated": "2026-11-20T13:29:43Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "jsmith", "LogonType": 2, "IpAddress": "10.0.2.69"}
+{"TimeCreated": "2026-11-20T13:31:01Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "kchen", "LogonType": 2, "IpAddress": "10.0.3.125"}
+{"TimeCreated": "2026-11-20T13:32:05Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "dbrown", "LogonType": 10, "IpAddress": "10.0.5.199"}
+{"TimeCreated": "2026-11-20T13:33:52Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "mlee", "LogonType": 3, "IpAddress": "10.0.2.102"}
+{"TimeCreated": "2026-11-20T13:35:18Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "swilson", "LogonType": 2, "IpAddress": "10.0.3.88"}
+{"TimeCreated": "2026-11-20T13:37:43Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "dbrown", "LogonType": 10, "IpAddress": "10.0.4.99"}
+{"TimeCreated": "2026-11-20T13:39:18Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "lmartin", "LogonType": 2, "IpAddress": "10.0.4.36"}
+{"TimeCreated": "2026-11-20T13:39:34Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.6.176"}
+{"TimeCreated": "2026-11-20T13:42:15Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "dbrown", "LogonType": 10, "IpAddress": "10.0.2.137"}
+{"TimeCreated": "2026-11-20T13:43:17Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "agarcia", "LogonType": 3, "IpAddress": "10.0.3.96"}
+{"TimeCreated": "2026-11-20T13:43:26Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "mlee", "LogonType": 3, "IpAddress": "10.0.6.157"}
+{"TimeCreated": "2026-11-20T13:44:54Z", "EventID": 4688, "Computer": "WS-17", "SubjectUserName": "kchen", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe Get-Process | Sort-Object CPU"}
+{"TimeCreated": "2026-11-20T13:46:19Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "rpatel", "LogonType": 10, "IpAddress": "10.0.3.65"}
+{"TimeCreated": "2026-11-20T13:48:42Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "mlee", "LogonType": 10, "IpAddress": "10.0.3.67"}
+{"TimeCreated": "2026-11-20T13:48:47Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "dbrown", "LogonType": 10, "IpAddress": "10.0.5.143"}
+{"TimeCreated": "2026-11-20T13:48:47Z", "EventID": 4688, "Computer": "WS-11", "SubjectUserName": "hkim", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe Get-Process | Sort-Object CPU"}
+{"TimeCreated": "2026-11-20T13:52:50Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "rpatel", "LogonType": 2, "IpAddress": "10.0.2.71"}
+{"TimeCreated": "2026-11-20T13:53:41Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "swilson", "LogonType": 2, "IpAddress": "10.0.5.27"}
+{"TimeCreated": "2026-11-20T13:54:38Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "ojones", "LogonType": 3, "IpAddress": "10.0.2.21"}
+{"TimeCreated": "2026-11-20T13:55:09Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "ojones", "LogonType": 2, "IpAddress": "10.0.6.72"}
+{"TimeCreated": "2026-11-20T14:00:10Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.6.178"}
+{"TimeCreated": "2026-11-20T14:00:59Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "swilson", "LogonType": 2, "IpAddress": "10.0.5.82"}
+{"TimeCreated": "2026-11-20T14:01:41Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "dbrown", "LogonType": 3, "IpAddress": "10.0.4.87"}
+{"TimeCreated": "2026-11-20T14:02:01Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "jsmith", "LogonType": 3, "IpAddress": "10.0.2.67"}
+{"TimeCreated": "2026-11-20T14:02:02Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "jsmith", "LogonType": 10, "IpAddress": "10.0.6.113"}
+{"TimeCreated": "2026-11-20T14:03:31Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "ojones", "LogonType": 2, "IpAddress": "10.0.3.72"}
+{"TimeCreated": "2026-11-20T14:03:56Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "swilson", "LogonType": 10, "IpAddress": "10.0.5.98"}
+{"TimeCreated": "2026-11-20T14:07:13Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.5.183"}
+{"TimeCreated": "2026-11-20T14:08:53Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "kchen", "LogonType": 10, "IpAddress": "10.0.4.91"}
+{"TimeCreated": "2026-11-20T14:09:05Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "hkim", "LogonType": 2, "IpAddress": "10.0.2.61"}
+{"TimeCreated": "2026-11-20T14:10:24Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "lmartin", "LogonType": 2, "IpAddress": "10.0.2.52"}
+{"TimeCreated": "2026-11-20T14:10:28Z", "EventID": 4688, "Computer": "WS-17", "SubjectUserName": "bdavis", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe Get-ChildItem C:\\Users"}
+{"TimeCreated": "2026-11-20T14:12:35Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "dbrown", "LogonType": 3, "IpAddress": "10.0.2.77"}
+{"TimeCreated": "2026-11-20T14:13:26Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "tnguyen", "LogonType": 3, "IpAddress": "10.0.5.104"}
+{"TimeCreated": "2026-11-20T14:14:45Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "bdavis", "LogonType": 3, "IpAddress": "10.0.5.20"}
+{"TimeCreated": "2026-11-20T14:17:34Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "mlee", "LogonType": 3, "IpAddress": "10.0.2.128"}
+{"TimeCreated": "2026-11-20T14:18:29Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "mlee", "LogonType": 3, "IpAddress": "10.0.1.144"}
+{"TimeCreated": "2026-11-20T14:18:51Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "dbrown", "LogonType": 10, "IpAddress": "10.0.2.167"}
+{"TimeCreated": "2026-11-20T14:20:10Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "kchen", "LogonType": 3, "IpAddress": "10.0.5.49"}
+{"TimeCreated": "2026-11-20T14:20:46Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "bdavis", "LogonType": 10, "IpAddress": "10.0.5.84"}
+{"TimeCreated": "2026-11-20T14:21:27Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "dbrown", "LogonType": 2, "IpAddress": "10.0.4.42"}
+{"TimeCreated": "2026-11-20T14:21:31Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "tnguyen", "LogonType": 2, "IpAddress": "10.0.6.156"}
+{"TimeCreated": "2026-11-20T14:21:50Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "ojones", "LogonType": 3, "IpAddress": "10.0.6.75"}
+{"TimeCreated": "2026-11-20T14:22:31Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "bdavis", "LogonType": 10, "IpAddress": "10.0.4.160"}
+{"TimeCreated": "2026-11-20T14:28:02Z", "EventID": 4688, "Computer": "WS-11", "SubjectUserName": "bdavis", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe -NoProfile Get-Service"}
+{"TimeCreated": "2026-11-20T14:28:28Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "lmartin", "LogonType": 2, "IpAddress": "10.0.1.76"}
+{"TimeCreated": "2026-11-20T14:28:59Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "mlee", "LogonType": 10, "IpAddress": "10.0.3.174"}
+{"TimeCreated": "2026-11-20T14:29:17Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "bdavis", "LogonType": 3, "IpAddress": "10.0.3.166", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T14:29:21Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "agarcia", "LogonType": 2, "IpAddress": "10.0.6.175"}
+{"TimeCreated": "2026-11-20T14:29:35Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "agarcia", "LogonType": 3, "IpAddress": "10.0.1.150", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T14:34:29Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "agarcia", "LogonType": 3, "IpAddress": "10.0.4.128"}
+{"TimeCreated": "2026-11-20T14:34:59Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "swilson", "LogonType": 2, "IpAddress": "10.0.2.83"}
+{"TimeCreated": "2026-11-20T14:37:49Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "rpatel", "LogonType": 3, "IpAddress": "10.0.5.19"}
+{"TimeCreated": "2026-11-20T14:39:45Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "bdavis", "LogonType": 10, "IpAddress": "10.0.6.134"}
+{"TimeCreated": "2026-11-20T14:40:08Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "rpatel", "LogonType": 10, "IpAddress": "10.0.1.154"}
+{"TimeCreated": "2026-11-20T14:41:49Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "rpatel", "LogonType": 10, "IpAddress": "10.0.4.122"}
+{"TimeCreated": "2026-11-20T14:42:52Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "dbrown", "LogonType": 3, "IpAddress": "10.0.5.81"}
+{"TimeCreated": "2026-11-20T14:45:27Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "dbrown", "LogonType": 10, "IpAddress": "10.0.6.48"}
+{"TimeCreated": "2026-11-20T14:45:48Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.2.153", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T14:46:35Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "bdavis", "LogonType": 2, "IpAddress": "10.0.6.69"}
+{"TimeCreated": "2026-11-20T14:47:49Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "mlee", "LogonType": 10, "IpAddress": "10.0.4.174"}
+{"TimeCreated": "2026-11-20T14:50:32Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "dbrown", "LogonType": 10, "IpAddress": "10.0.3.122"}
+{"TimeCreated": "2026-11-20T14:52:35Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.2.21"}
+{"TimeCreated": "2026-11-20T14:55:56Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "tnguyen", "LogonType": 3, "IpAddress": "10.0.5.129"}
+{"TimeCreated": "2026-11-20T14:56:15Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "ojones", "LogonType": 2, "IpAddress": "10.0.1.49"}
+{"TimeCreated": "2026-11-20T14:56:48Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "dbrown", "LogonType": 2, "IpAddress": "10.0.1.130"}
+{"TimeCreated": "2026-11-20T14:57:58Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "dbrown", "LogonType": 3, "IpAddress": "10.0.1.111"}
+{"TimeCreated": "2026-11-20T15:00:09Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "dbrown", "LogonType": 2, "IpAddress": "10.0.4.23"}
+{"TimeCreated": "2026-11-20T15:01:32Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "kchen", "LogonType": 3, "IpAddress": "10.0.6.75"}
+{"TimeCreated": "2026-11-20T15:04:34Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "kchen", "LogonType": 2, "IpAddress": "10.0.3.141"}
+{"TimeCreated": "2026-11-20T15:05:29Z", "EventID": 4688, "Computer": "WS-12", "SubjectUserName": "bdavis", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe -NoProfile Get-Service"}
+{"TimeCreated": "2026-11-20T15:05:32Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.5.40"}
+{"TimeCreated": "2026-11-20T15:06:26Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "tnguyen", "LogonType": 3, "IpAddress": "10.0.1.180"}
+{"TimeCreated": "2026-11-20T15:07:00Z", "EventID": 4688, "Computer": "WS-12", "SubjectUserName": "agarcia", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe Get-Process | Sort-Object CPU"}
+{"TimeCreated": "2026-11-20T15:09:02Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "jsmith", "LogonType": 10, "IpAddress": "10.0.5.65"}
+{"TimeCreated": "2026-11-20T15:09:12Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.5.12"}
+{"TimeCreated": "2026-11-20T15:09:32Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "lmartin", "LogonType": 10, "IpAddress": "10.0.1.131"}
+{"TimeCreated": "2026-11-20T15:09:53Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "agarcia", "LogonType": 10, "IpAddress": "10.0.1.135"}
+{"TimeCreated": "2026-11-20T15:10:48Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.2.173"}
+{"TimeCreated": "2026-11-20T15:13:14Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "tnguyen", "LogonType": 3, "IpAddress": "10.0.2.147", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T15:14:20Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "rpatel", "LogonType": 3, "IpAddress": "10.0.6.105"}
+{"TimeCreated": "2026-11-20T15:24:31Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.2.143"}
+{"TimeCreated": "2026-11-20T15:25:49Z", "EventID": 4688, "Computer": "WS-12", "SubjectUserName": "hkim", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe Get-Process | Sort-Object CPU"}
+{"TimeCreated": "2026-11-20T15:26:09Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "agarcia", "LogonType": 10, "IpAddress": "10.0.6.193"}
+{"TimeCreated": "2026-11-20T15:35:48Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "rpatel", "LogonType": 10, "IpAddress": "10.0.6.111"}
+{"TimeCreated": "2026-11-20T15:36:32Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "kchen", "LogonType": 3, "IpAddress": "10.0.6.104"}
+{"TimeCreated": "2026-11-20T15:42:07Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "jsmith", "LogonType": 3, "IpAddress": "10.0.5.111"}
+{"TimeCreated": "2026-11-20T15:42:19Z", "EventID": 4688, "Computer": "WS-21", "SubjectUserName": "dbrown", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe Get-Process | Sort-Object CPU"}
+{"TimeCreated": "2026-11-20T15:42:29Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "agarcia", "LogonType": 10, "IpAddress": "10.0.6.185"}
+{"TimeCreated": "2026-11-20T15:42:45Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "tnguyen", "LogonType": 2, "IpAddress": "10.0.3.151"}
+{"TimeCreated": "2026-11-20T15:50:47Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "swilson", "LogonType": 2, "IpAddress": "10.0.2.183"}
+{"TimeCreated": "2026-11-20T15:51:29Z", "EventID": 4688, "Computer": "WS-11", "SubjectUserName": "lmartin", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe -NoProfile Get-Service"}
+{"TimeCreated": "2026-11-20T15:52:05Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "mlee", "LogonType": 10, "IpAddress": "10.0.1.121"}
+{"TimeCreated": "2026-11-20T15:52:19Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "agarcia", "LogonType": 2, "IpAddress": "10.0.2.131"}
+{"TimeCreated": "2026-11-20T15:53:24Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.4.197"}
+{"TimeCreated": "2026-11-20T15:53:26Z", "EventID": 4688, "Computer": "WS-11", "SubjectUserName": "rpatel", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe Get-Process | Sort-Object CPU"}
+{"TimeCreated": "2026-11-20T15:54:13Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "jsmith", "LogonType": 10, "IpAddress": "10.0.4.97"}
+{"TimeCreated": "2026-11-20T15:55:14Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "kchen", "LogonType": 2, "IpAddress": "10.0.5.175"}
+{"TimeCreated": "2026-11-20T15:55:21Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "rpatel", "LogonType": 2, "IpAddress": "10.0.1.152"}
+{"TimeCreated": "2026-11-20T15:56:24Z", "EventID": 4688, "Computer": "WS-12", "SubjectUserName": "jsmith", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe -NoProfile Get-Service"}
+{"TimeCreated": "2026-11-20T15:57:54Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "lmartin", "LogonType": 10, "IpAddress": "10.0.4.50"}
+{"TimeCreated": "2026-11-20T15:59:01Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "kchen", "LogonType": 3, "IpAddress": "10.0.1.111"}
+{"TimeCreated": "2026-11-20T16:03:44Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "bdavis", "LogonType": 10, "IpAddress": "10.0.4.39"}
+{"TimeCreated": "2026-11-20T16:04:39Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "jsmith", "LogonType": 2, "IpAddress": "10.0.6.157"}
+{"TimeCreated": "2026-11-20T16:07:24Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.2.190"}
+{"TimeCreated": "2026-11-20T16:08:06Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "rpatel", "LogonType": 3, "IpAddress": "10.0.6.96"}
+{"TimeCreated": "2026-11-20T16:08:58Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.6.199"}
+{"TimeCreated": "2026-11-20T16:09:40Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "rpatel", "LogonType": 10, "IpAddress": "10.0.3.66"}
+{"TimeCreated": "2026-11-20T16:09:42Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "dbrown", "LogonType": 10, "IpAddress": "10.0.1.157"}
+{"TimeCreated": "2026-11-20T16:12:12Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "swilson", "LogonType": 10, "IpAddress": "10.0.1.171"}
+{"TimeCreated": "2026-11-20T16:13:53Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "ojones", "LogonType": 2, "IpAddress": "10.0.2.131"}
+{"TimeCreated": "2026-11-20T16:18:17Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.2.79"}
+{"TimeCreated": "2026-11-20T16:20:07Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "hkim", "LogonType": 2, "IpAddress": "10.0.2.27"}
+{"TimeCreated": "2026-11-20T16:21:53Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.6.70"}
+{"TimeCreated": "2026-11-20T16:25:20Z", "EventID": 4688, "Computer": "WS-11", "SubjectUserName": "rpatel", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe -NoProfile Get-Service"}
+{"TimeCreated": "2026-11-20T16:30:07Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "jsmith", "LogonType": 10, "IpAddress": "10.0.6.35"}
+{"TimeCreated": "2026-11-20T16:30:20Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "dbrown", "LogonType": 2, "IpAddress": "10.0.3.157"}
+{"TimeCreated": "2026-11-20T16:30:24Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "hkim", "LogonType": 2, "IpAddress": "10.0.4.27"}
+{"TimeCreated": "2026-11-20T16:30:50Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "jsmith", "LogonType": 10, "IpAddress": "10.0.4.115"}
+{"TimeCreated": "2026-11-20T16:30:56Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "bdavis", "LogonType": 10, "IpAddress": "10.0.6.137"}
+{"TimeCreated": "2026-11-20T16:31:52Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "dbrown", "LogonType": 3, "IpAddress": "10.0.6.103"}
+{"TimeCreated": "2026-11-20T16:34:00Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "swilson", "LogonType": 10, "IpAddress": "10.0.4.13"}
+{"TimeCreated": "2026-11-20T16:34:06Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "ojones", "LogonType": 3, "IpAddress": "10.0.1.46"}
+{"TimeCreated": "2026-11-20T16:36:03Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "bdavis", "LogonType": 3, "IpAddress": "10.0.6.25", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T16:39:17Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "lmartin", "LogonType": 2, "IpAddress": "10.0.4.125"}
+{"TimeCreated": "2026-11-20T16:40:52Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "lmartin", "LogonType": 10, "IpAddress": "10.0.2.31"}
+{"TimeCreated": "2026-11-20T16:46:08Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "dbrown", "LogonType": 3, "IpAddress": "10.0.4.116"}
+{"TimeCreated": "2026-11-20T16:48:16Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "agarcia", "LogonType": 10, "IpAddress": "10.0.6.173"}
+{"TimeCreated": "2026-11-20T16:49:28Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "agarcia", "LogonType": 10, "IpAddress": "10.0.3.51"}
+{"TimeCreated": "2026-11-20T16:50:27Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "dbrown", "LogonType": 2, "IpAddress": "10.0.4.187"}
+{"TimeCreated": "2026-11-20T16:50:39Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.6.151"}
+{"TimeCreated": "2026-11-20T16:51:16Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "swilson", "LogonType": 10, "IpAddress": "10.0.2.92"}
+{"TimeCreated": "2026-11-20T16:53:30Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "kchen", "LogonType": 2, "IpAddress": "10.0.1.42"}
+{"TimeCreated": "2026-11-20T16:53:44Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "swilson", "LogonType": 2, "IpAddress": "10.0.2.26"}
+{"TimeCreated": "2026-11-20T16:54:01Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "lmartin", "LogonType": 10, "IpAddress": "10.0.4.93"}
+{"TimeCreated": "2026-11-20T16:54:06Z", "EventID": 4688, "Computer": "WS-21", "SubjectUserName": "agarcia", "NewProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "CommandLine": "powershell.exe Get-Process | Sort-Object CPU"}
+{"TimeCreated": "2026-11-20T16:57:34Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "kchen", "LogonType": 10, "IpAddress": "10.0.2.81"}
+{"TimeCreated": "2026-11-20T17:02:12Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "mlee", "LogonType": 10, "IpAddress": "10.0.4.140"}
+{"TimeCreated": "2026-11-20T17:02:20Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "hkim", "LogonType": 10, "IpAddress": "10.0.5.165"}
+{"TimeCreated": "2026-11-20T17:02:28Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "agarcia", "LogonType": 3, "IpAddress": "10.0.6.75"}
+{"TimeCreated": "2026-11-20T17:07:02Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.2.121"}
+{"TimeCreated": "2026-11-20T17:07:42Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.1.194"}
+{"TimeCreated": "2026-11-20T17:07:59Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.6.87"}
+{"TimeCreated": "2026-11-20T17:09:46Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "hkim", "LogonType": 10, "IpAddress": "10.0.2.118"}
+{"TimeCreated": "2026-11-20T17:11:00Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "tnguyen", "LogonType": 2, "IpAddress": "10.0.4.16"}
+{"TimeCreated": "2026-11-20T17:12:15Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.1.17"}
+{"TimeCreated": "2026-11-20T17:13:03Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "ojones", "LogonType": 3, "IpAddress": "10.0.4.193"}
+{"TimeCreated": "2026-11-20T17:16:36Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "lmartin", "LogonType": 2, "IpAddress": "10.0.3.195"}
+{"TimeCreated": "2026-11-20T17:17:07Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.4.176", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T17:18:11Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "hkim", "LogonType": 10, "IpAddress": "10.0.6.53"}
+{"TimeCreated": "2026-11-20T17:19:41Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "agarcia", "LogonType": 2, "IpAddress": "10.0.1.200"}
+{"TimeCreated": "2026-11-20T17:21:06Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "swilson", "LogonType": 2, "IpAddress": "10.0.4.135"}
+{"TimeCreated": "2026-11-20T17:21:08Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "dbrown", "LogonType": 2, "IpAddress": "10.0.3.163"}
+{"TimeCreated": "2026-11-20T17:25:06Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "swilson", "LogonType": 3, "IpAddress": "10.0.4.138"}
+{"TimeCreated": "2026-11-20T17:25:27Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "swilson", "LogonType": 2, "IpAddress": "10.0.2.49"}
+{"TimeCreated": "2026-11-20T17:27:31Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "hkim", "LogonType": 10, "IpAddress": "10.0.1.54"}
+{"TimeCreated": "2026-11-20T17:29:31Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "bdavis", "LogonType": 10, "IpAddress": "10.0.2.139"}
+{"TimeCreated": "2026-11-20T17:32:25Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "hkim", "LogonType": 2, "IpAddress": "10.0.1.47"}
+{"TimeCreated": "2026-11-20T17:38:08Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "rpatel", "LogonType": 10, "IpAddress": "10.0.5.112"}
+{"TimeCreated": "2026-11-20T17:38:40Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "bdavis", "LogonType": 3, "IpAddress": "10.0.2.162"}
+{"TimeCreated": "2026-11-20T17:39:55Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.4.69"}
+{"TimeCreated": "2026-11-20T17:42:16Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.2.89"}
+{"TimeCreated": "2026-11-20T17:43:12Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.6.152"}
+{"TimeCreated": "2026-11-20T17:45:25Z", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "agarcia", "LogonType": 3, "IpAddress": "10.0.4.177", "Status": "0xC000006A"}
+{"TimeCreated": "2026-11-20T17:45:26Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "hkim", "LogonType": 3, "IpAddress": "10.0.1.154"}
+{"TimeCreated": "2026-11-20T17:46:43Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "ojones", "LogonType": 10, "IpAddress": "10.0.6.171"}
+{"TimeCreated": "2026-11-20T17:47:16Z", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.5.154"}
+{"TimeCreated": "2026-11-20T17:47:20Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "swilson", "LogonType": 2, "IpAddress": "10.0.2.26"}
+{"TimeCreated": "2026-11-20T17:52:37Z", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "ojones", "LogonType": 2, "IpAddress": "10.0.5.63"}
+{"TimeCreated": "2026-11-20T17:52:49Z", "EventID": 4624, "Computer": "WS-21", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.1.175"}
+{"TimeCreated": "2026-11-20T17:53:05Z", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "hkim", "LogonType": 10, "IpAddress": "10.0.2.185"}
+{"TimeCreated": "2026-11-20T17:57:25Z", "EventID": 4624, "Computer": "FS-01", "TargetUserName": "mlee", "LogonType": 2, "IpAddress": "10.0.5.77"}
+{"TimeCreated": "2026-11-20T17:57:46Z", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "lmartin", "LogonType": 3, "IpAddress": "10.0.6.126"}
